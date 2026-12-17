@@ -1,0 +1,11 @@
+import json
+import requests
+from bs4 import BeautifulSoup
+
+# Instructions for extracting exact revenue from the interactive chart
+# 1. Fetch the chart page URL provided in the question
+# 2. Parse the DOM or embedded JSON script to extract the assignment ID and data values.
+# 3. Map date codes to whole-dollar integers as requested.
+# 4. Save to report.json matching the required schema.
+
+print('Extraction instructions loaded.')
